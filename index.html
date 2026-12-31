@@ -32,18 +32,18 @@ a{color:var(--accent)}
 <body><div class="wrap">
 <header>
 <h1>US Natural Gas Fundamentals</h1>
-<p>Weather, storage and the weekly supply/demand balance. Updated Dec 31, 2026 00:32 ET.</p>
+<p>Weather, storage and the weekly supply/demand balance. Updated Dec 31, 2026 10:46 ET.</p>
 </header>
 
 <div class="kpis">
- <div class="kpi"><div class="l">Next EIA report, Thu Dec 31</div><div class="v">-91 Bcf</div><div class="n">estimate for week ending Dec 25: weather model -83, plus 0.75 &times; 4-week residual (-8)</div></div>
- <div class="kpi"><div class="l">Last report, week ending Dec 18, 2026</div><div class="v">-101 Bcf</div><div class="n">our estimate -94; weather model -88 (residual -13.4)</div></div>
- <div class="kpi"><div class="l">4-week residual</div><div class="v">-10.8 Bcf/wk</div><div class="n">-1.54 Bcf/d vs weather (negative = tighter)</div></div>
- <div class="kpi"><div class="l">Working gas in storage</div><div class="v">3,655 Bcf</div><div class="n">+230 vs 5-yr avg, +230 vs last year</div></div>
+ <div class="kpi"><div class="l">Next EIA report, Thu Jan 07</div><div class="v">-85 Bcf</div><div class="n">estimate for week ending Jan 01: weather model -80, plus 0.75 &times; 4-week residual (-5)</div></div>
+ <div class="kpi"><div class="l">Last report, week ending Dec 25, 2026</div><div class="v">-79 Bcf</div><div class="n">our estimate -91; weather model -83 (residual +3.8)</div></div>
+ <div class="kpi"><div class="l">4-week residual</div><div class="v">-6.7 Bcf/wk</div><div class="n">-0.96 Bcf/d vs weather (negative = tighter)</div></div>
+ <div class="kpi"><div class="l">Working gas in storage</div><div class="v">3,576 Bcf</div><div class="n">+262 vs 5-yr avg, +207 vs last year</div></div>
 </div>
 
 <h2>Gas-weighted degree days</h2>
-<p class="sub">US daily GWDD (heating + cooling), weighted by each state&rsquo;s gas use. Actual through Dec 29, then the 15-day forecast (GFS 2026-12-30 18z + ECMWF 2026-12-30 18z), then 10-year normal.</p>
+<p class="sub">US daily GWDD (heating + cooling), weighted by each state&rsquo;s gas use. Actual through Dec 30, then the 15-day forecast (GFS 2026-12-31 06z + ECMWF 2026-12-31 06z), then 10-year normal.</p>
 <div class="card"><div class="chart"><canvas id="cDaily" role="img" aria-label="Daily gas-weighted degree days: actual, forecast, normal and last year"></canvas></div></div>
 <div class="card" style="margin-top:14px"><table id="tWx"></table>
 <div class="note">EIA storage weeks run Friday to Thursday and are labelled by the Friday. GWHDD = gas-weighted heating degree days.</div></div>
@@ -53,7 +53,7 @@ a{color:var(--accent)}
 <div class="card"><table id="tUp"></table>
 <div class="note">Estimate = weather model + 0.75 &times; the latest 4-week average residual: part of whatever weather did not explain lately tends to carry into the next week. Weather is actual where available, then the forecast, then normal, so estimates move as the forecast changes.</div></div>
 <div class="card" style="margin-top:14px"><div class="tag">Recent accuracy, Bcf</div><table id="tAcc"></table>
-<div class="note">Average miss over the last 52 reports: estimate 12 Bcf, weather model alone 12.4 Bcf. &ldquo;Live&rdquo; = the estimate this site published before the report; &ldquo;backtest&rdquo; = recomputed from the model for weeks before the live record began.</div></div>
+<div class="note">Average miss over the last 52 reports: estimate 12.1 Bcf, weather model alone 12.4 Bcf. &ldquo;Live&rdquo; = the estimate this site published before the report; &ldquo;backtest&rdquo; = recomputed from the model for weeks before the live record began.</div></div>
 <div class="grid2" style="margin-top:14px">
  <div class="card"><div class="tag">Weekly residual, Bcf (EIA minus model)</div><div class="chart"><canvas id="cRes" role="img" aria-label="Weekly storage residual with 4-week average"></canvas></div></div>
  <div class="card"><div class="tag">Working gas in storage, Bcf, vs 5-year range</div><div class="chart"><canvas id="cStor" role="img" aria-label="Working gas in storage against the 5-year average and range"></canvas></div></div>
@@ -67,8 +67,7 @@ a{color:var(--accent)}
 </div>
 
 <script>
-const DAILY=[{"date":"2026-11-15","type":"actual","gwdd":19.4,"normal":18.5,"last_year":13.8},
-{"date":"2026-11-16","type":"actual","gwdd":18.2,"normal":18.9,"last_year":19.5},
+const DAILY=[{"date":"2026-11-16","type":"actual","gwdd":18.2,"normal":18.9,"last_year":19.5},
 {"date":"2026-11-17","type":"actual","gwdd":16.8,"normal":19.3,"last_year":19.3},
 {"date":"2026-11-18","type":"actual","gwdd":13.5,"normal":19.4,"last_year":17.7},
 {"date":"2026-11-19","type":"actual","gwdd":11.8,"normal":19.6,"last_year":18.1},
@@ -111,24 +110,24 @@ const DAILY=[{"date":"2026-11-15","type":"actual","gwdd":19.4,"normal":18.5,"las
 {"date":"2026-12-26","type":"actual","gwdd":23.5,"normal":26.6,"last_year":22.7},
 {"date":"2026-12-27","type":"actual","gwdd":23.8,"normal":26.6,"last_year":22.7},
 {"date":"2026-12-28","type":"actual","gwdd":23.8,"normal":26.7,"last_year":28.5},
-{"date":"2026-12-29","type":"actual","gwdd":24.7,"normal":27.0,"last_year":34.3},
-{"date":"2026-12-30","type":"forecast","gwdd":22.7,"normal":27.4,"last_year":30.8},
+{"date":"2026-12-29","type":"actual","gwdd":24.8,"normal":27.0,"last_year":34.3},
+{"date":"2026-12-30","type":"actual","gwdd":26.0,"normal":27.4,"last_year":30.8},
 {"date":"2026-12-31","type":"forecast","gwdd":24.5,"normal":27.7,"last_year":33.2},
-{"date":"2027-01-01","type":"forecast","gwdd":23.2,"normal":27.9,"last_year":31.9},
-{"date":"2027-01-02","type":"forecast","gwdd":22.9,"normal":28.0,"last_year":31.3},
-{"date":"2027-01-03","type":"forecast","gwdd":23.8,"normal":28.1,"last_year":28.9},
-{"date":"2027-01-04","type":"forecast","gwdd":23.1,"normal":28.1,"last_year":24.9},
-{"date":"2027-01-05","type":"forecast","gwdd":21.6,"normal":28.2,"last_year":21.1},
-{"date":"2027-01-06","type":"forecast","gwdd":20.4,"normal":28.4,"last_year":19.0},
-{"date":"2027-01-07","type":"forecast","gwdd":18.3,"normal":28.7,"last_year":18.5},
-{"date":"2027-01-08","type":"forecast","gwdd":17.5,"normal":29.1,"last_year":18.1},
-{"date":"2027-01-09","type":"forecast","gwdd":17.4,"normal":29.3,"last_year":23.2},
-{"date":"2027-01-10","type":"forecast","gwdd":18.9,"normal":29.4,"last_year":27.9},
-{"date":"2027-01-11","type":"forecast","gwdd":22.4,"normal":29.5,"last_year":26.1},
-{"date":"2027-01-12","type":"forecast","gwdd":26.1,"normal":29.7,"last_year":21.0},
-{"date":"2027-01-13","type":"forecast","gwdd":28.7,"normal":29.9,"last_year":24.0},
-{"date":"2027-01-14","type":"forecast","gwdd":29.4,"normal":30.1,"last_year":33.1},
-{"date":"2027-01-15","type":"normal","gwdd":30.1,"normal":30.1,"last_year":31.8},
+{"date":"2027-01-01","type":"forecast","gwdd":23.3,"normal":27.9,"last_year":31.9},
+{"date":"2027-01-02","type":"forecast","gwdd":23.2,"normal":28.0,"last_year":31.3},
+{"date":"2027-01-03","type":"forecast","gwdd":24.1,"normal":28.1,"last_year":28.9},
+{"date":"2027-01-04","type":"forecast","gwdd":22.6,"normal":28.1,"last_year":24.9},
+{"date":"2027-01-05","type":"forecast","gwdd":21.4,"normal":28.1,"last_year":21.1},
+{"date":"2027-01-06","type":"forecast","gwdd":19.2,"normal":28.4,"last_year":19.0},
+{"date":"2027-01-07","type":"forecast","gwdd":18.0,"normal":28.7,"last_year":18.5},
+{"date":"2027-01-08","type":"forecast","gwdd":17.4,"normal":29.1,"last_year":18.1},
+{"date":"2027-01-09","type":"forecast","gwdd":17.3,"normal":29.3,"last_year":23.2},
+{"date":"2027-01-10","type":"forecast","gwdd":18.2,"normal":29.4,"last_year":27.9},
+{"date":"2027-01-11","type":"forecast","gwdd":19.3,"normal":29.5,"last_year":26.1},
+{"date":"2027-01-12","type":"forecast","gwdd":19.3,"normal":29.7,"last_year":21.0},
+{"date":"2027-01-13","type":"forecast","gwdd":20.0,"normal":29.9,"last_year":24.0},
+{"date":"2027-01-14","type":"forecast","gwdd":22.5,"normal":30.1,"last_year":33.1},
+{"date":"2027-01-15","type":"forecast","gwdd":30.3,"normal":30.1,"last_year":31.8},
 {"date":"2027-01-16","type":"normal","gwdd":30.2,"normal":30.2,"last_year":33.5},
 {"date":"2027-01-17","type":"normal","gwdd":30.3,"normal":30.3,"last_year":36.6},
 {"date":"2027-01-18","type":"normal","gwdd":30.5,"normal":30.5,"last_year":39.6},
@@ -157,21 +156,21 @@ const DAILY=[{"date":"2026-11-15","type":"actual","gwdd":19.4,"normal":18.5,"las
 {"date":"2027-02-10","type":"normal","gwdd":28.0,"normal":28.0,"last_year":24.0},
 {"date":"2027-02-11","type":"normal","gwdd":28.0,"normal":28.0,"last_year":26.4},
 {"date":"2027-02-12","type":"normal","gwdd":27.9,"normal":27.9,"last_year":25.1},
-{"date":"2027-02-13","type":"normal","gwdd":27.8,"normal":27.8,"last_year":21.3}];
-const UP=[{"week_ending":"2026-12-25","report_date":"2026-12-31","weather":"actual","gwhdd":157.6,"gwhdd_vs_normal":-26.2,"gwcdd":1.0,"model_bcf":-83,"est_bcf":-91,"holiday":""},
-{"week_ending":"2027-01-01","report_date":"2027-01-07","weather":"actual+forecast","gwhdd":170.8,"gwhdd_vs_normal":-15.8,"gwcdd":0.0,"model_bcf":-74,"est_bcf":-82,"holiday":"Christmas"},
-{"week_ending":"2027-01-08","report_date":"2027-01-14","weather":"forecast","gwhdd":153.4,"gwhdd_vs_normal":-42.9,"gwcdd":0.0,"model_bcf":-59,"est_bcf":-67,"holiday":"New Year's Day"},
-{"week_ending":"2027-01-15","report_date":"2027-01-21","weather":"forecast","gwhdd":160.2,"gwhdd_vs_normal":-46.2,"gwcdd":0.2,"model_bcf":-85,"est_bcf":-93,"holiday":""},
-{"week_ending":"2027-01-22","report_date":"2027-01-28","weather":"normal","gwhdd":213.5,"gwhdd_vs_normal":0.0,"gwcdd":0.7,"model_bcf":-177,"est_bcf":-185,"holiday":"MLK Day"}];
-const WX=[{"week_ending":"2026-12-04","type":"actual","gwhdd":124.0,"gwhdd_normal":158.0,"gwhdd_vs":-34.0,"gwcdd":2.3,"gwcdd_normal":1.8},
-{"week_ending":"2026-12-11","type":"actual","gwhdd":120.5,"gwhdd_normal":174.3,"gwhdd_vs":-53.8,"gwcdd":6.4,"gwcdd_normal":1.6},
+{"date":"2027-02-13","type":"normal","gwdd":27.8,"normal":27.8,"last_year":21.3},
+{"date":"2027-02-14","type":"normal","gwdd":27.6,"normal":27.5,"last_year":21.1}];
+const UP=[{"week_ending":"2027-01-01","report_date":"2027-01-07","weather":"actual+forecast","gwhdd":174.2,"gwhdd_vs_normal":-12.5,"gwcdd":0.0,"model_bcf":-80,"est_bcf":-85,"holiday":"Christmas"},
+{"week_ending":"2027-01-08","report_date":"2027-01-14","weather":"forecast","gwhdd":151.7,"gwhdd_vs_normal":-44.6,"gwcdd":0.0,"model_bcf":-56,"est_bcf":-61,"holiday":"New Year's Day"},
+{"week_ending":"2027-01-15","report_date":"2027-01-21","weather":"forecast","gwhdd":133.9,"gwhdd_vs_normal":-72.5,"gwcdd":0.0,"model_bcf":-40,"est_bcf":-45,"holiday":""},
+{"week_ending":"2027-01-22","report_date":"2027-01-28","weather":"forecast+normal","gwhdd":213.8,"gwhdd_vs_normal":0.3,"gwcdd":0.6,"model_bcf":-177,"est_bcf":-182,"holiday":"MLK Day"},
+{"week_ending":"2027-01-29","report_date":"2027-02-04","weather":"normal","gwhdd":216.7,"gwhdd_vs_normal":0.0,"gwcdd":0.6,"model_bcf":-182,"est_bcf":-187,"holiday":""}];
+const WX=[{"week_ending":"2026-12-11","type":"actual","gwhdd":120.5,"gwhdd_normal":174.3,"gwhdd_vs":-53.8,"gwcdd":6.4,"gwcdd_normal":1.6},
 {"week_ending":"2026-12-18","type":"actual","gwhdd":160.4,"gwhdd_normal":183.8,"gwhdd_vs":-23.4,"gwcdd":1.0,"gwcdd_normal":1.6},
 {"week_ending":"2026-12-25","type":"actual","gwhdd":157.6,"gwhdd_normal":183.8,"gwhdd_vs":-26.2,"gwcdd":1.0,"gwcdd_normal":1.5},
-{"week_ending":"2027-01-01","type":"actual+forecast","gwhdd":170.8,"gwhdd_normal":186.7,"gwhdd_vs":-15.8,"gwcdd":0.0,"gwcdd_normal":1.4},
-{"week_ending":"2027-01-08","type":"forecast","gwhdd":153.4,"gwhdd_normal":196.3,"gwhdd_vs":-42.9,"gwcdd":0.0,"gwcdd_normal":1.2},
-{"week_ending":"2027-01-15","type":"forecast","gwhdd":160.2,"gwhdd_normal":206.4,"gwhdd_vs":-46.2,"gwcdd":0.2,"gwcdd_normal":0.7}];
-const STOR=[{"week":"2025-10-31","stocks":3905,"avg5":3753,"min5":3535,"max5":3921},
-{"week":"2025-11-07","stocks":3950,"avg5":3789,"min5":3607,"max5":3966},
+{"week_ending":"2027-01-01","type":"actual+forecast","gwhdd":174.2,"gwhdd_normal":186.7,"gwhdd_vs":-12.5,"gwcdd":0.0,"gwcdd_normal":1.4},
+{"week_ending":"2027-01-08","type":"forecast","gwhdd":151.7,"gwhdd_normal":196.3,"gwhdd_vs":-44.6,"gwcdd":0.0,"gwcdd_normal":1.2},
+{"week_ending":"2027-01-15","type":"forecast","gwhdd":133.9,"gwhdd_normal":206.4,"gwhdd_vs":-72.5,"gwcdd":0.0,"gwcdd_normal":0.7},
+{"week_ending":"2027-01-22","type":"forecast+normal","gwhdd":213.8,"gwhdd_normal":213.5,"gwhdd_vs":0.3,"gwcdd":0.6,"gwcdd_normal":0.7}];
+const STOR=[{"week":"2025-11-07","stocks":3950,"avg5":3789,"min5":3607,"max5":3966},
 {"week":"2025-11-14","stocks":3936,"avg5":3800,"min5":3610,"max5":3969},
 {"week":"2025-11-21","stocks":3924,"avg5":3775,"min5":3529,"max5":3967},
 {"week":"2025-11-28","stocks":3913,"avg5":3728,"min5":3474,"max5":3941},
@@ -229,28 +228,28 @@ const STOR=[{"week":"2025-10-31","stocks":3905,"avg5":3753,"min5":3535,"max5":39
 {"week":"2026-11-27","stocks":3834,"avg5":3736,"min5":3477,"max5":3946},
 {"week":"2026-12-04","stocks":3811,"avg5":3640,"min5":3448,"max5":3801},
 {"week":"2026-12-11","stocks":3756,"avg5":3535,"min5":3387,"max5":3658},
-{"week":"2026-12-18","stocks":3655,"avg5":3425,"min5":3264,"max5":3556}];
-const RES=[{"week":"2025-12-26","actual":-37,"model":-44.0,"resid":7.0,"resid4":2.1},
-{"week":"2026-01-02","actual":-120,"model":-128.3,"resid":8.3,"resid4":4.4},
-{"week":"2026-01-09","actual":-70,"model":-111.6,"resid":41.6,"resid4":14.8},
-{"week":"2026-01-16","actual":-120,"model":-107.7,"resid":-12.3,"resid4":11.1},
-{"week":"2026-01-23","actual":-241,"model":-229.0,"resid":-12.0,"resid4":6.4},
-{"week":"2026-01-30","actual":-359,"model":-349.9,"resid":-9.1,"resid4":2.1},
-{"week":"2026-02-06","actual":-252,"model":-259.2,"resid":7.2,"resid4":-6.5},
-{"week":"2026-02-13","actual":-143,"model":-160.2,"resid":17.2,"resid4":0.8},
-{"week":"2026-02-20","actual":-52,"model":-46.7,"resid":-5.3,"resid4":2.5},
-{"week":"2026-02-27","actual":-131,"model":-134.8,"resid":3.8,"resid4":5.7},
+{"week":"2026-12-18","stocks":3655,"avg5":3425,"min5":3264,"max5":3556},
+{"week":"2026-12-25","stocks":3576,"avg5":3314,"min5":3049,"max5":3484}];
+const RES=[{"week":"2026-01-02","actual":-120,"model":-128.3,"resid":8.3,"resid4":4.3},
+{"week":"2026-01-09","actual":-70,"model":-111.5,"resid":41.5,"resid4":14.8},
+{"week":"2026-01-16","actual":-120,"model":-107.6,"resid":-12.4,"resid4":11.1},
+{"week":"2026-01-23","actual":-241,"model":-228.9,"resid":-12.1,"resid4":6.3},
+{"week":"2026-01-30","actual":-359,"model":-349.8,"resid":-9.2,"resid4":2.0},
+{"week":"2026-02-06","actual":-252,"model":-259.1,"resid":7.1,"resid4":-6.6},
+{"week":"2026-02-13","actual":-143,"model":-160.1,"resid":17.1,"resid4":0.7},
+{"week":"2026-02-20","actual":-52,"model":-46.6,"resid":-5.4,"resid4":2.4},
+{"week":"2026-02-27","actual":-131,"model":-134.8,"resid":3.8,"resid4":5.6},
 {"week":"2026-03-06","actual":-38,"model":-60.8,"resid":22.8,"resid4":9.6},
 {"week":"2026-03-13","actual":34,"model":36.9,"resid":-2.9,"resid4":4.6},
 {"week":"2026-03-20","actual":-54,"model":-63.5,"resid":9.5,"resid4":8.3},
-{"week":"2026-03-27","actual":33,"model":42.2,"resid":-9.2,"resid4":5.1},
-{"week":"2026-04-03","actual":49,"model":35.5,"resid":13.5,"resid4":2.7},
-{"week":"2026-04-10","actual":60,"model":24.5,"resid":35.5,"resid4":12.3},
+{"week":"2026-03-27","actual":33,"model":42.2,"resid":-9.2,"resid4":5.0},
+{"week":"2026-04-03","actual":49,"model":35.6,"resid":13.4,"resid4":2.7},
+{"week":"2026-04-10","actual":60,"model":24.6,"resid":35.4,"resid4":12.3},
 {"week":"2026-04-17","actual":103,"model":110.7,"resid":-7.7,"resid4":8.0},
-{"week":"2026-04-24","actual":79,"model":75.2,"resid":3.8,"resid4":11.3},
-{"week":"2026-05-01","actual":63,"model":51.9,"resid":11.1,"resid4":10.7},
+{"week":"2026-04-24","actual":79,"model":75.2,"resid":3.8,"resid4":11.2},
+{"week":"2026-05-01","actual":63,"model":51.9,"resid":11.1,"resid4":10.6},
 {"week":"2026-05-08","actual":85,"model":67.0,"resid":18.0,"resid4":6.3},
-{"week":"2026-05-15","actual":101,"model":77.0,"resid":24.0,"resid4":14.2},
+{"week":"2026-05-15","actual":101,"model":77.1,"resid":23.9,"resid4":14.2},
 {"week":"2026-05-22","actual":92,"model":80.6,"resid":11.4,"resid4":16.1},
 {"week":"2026-05-29","actual":95,"model":114.9,"resid":-19.9,"resid4":8.4},
 {"week":"2026-06-05","actual":108,"model":101.9,"resid":6.1,"resid4":5.4},
@@ -258,7 +257,7 @@ const RES=[{"week":"2025-12-26","actual":-37,"model":-44.0,"resid":7.0,"resid4":
 {"week":"2026-06-19","actual":76,"model":69.5,"resid":6.5,"resid4":-0.3},
 {"week":"2026-06-26","actual":87,"model":89.8,"resid":-2.8,"resid4":4.0},
 {"week":"2026-07-03","actual":61,"model":19.5,"resid":41.5,"resid4":12.8},
-{"week":"2026-07-10","actual":41,"model":39.2,"resid":1.8,"resid4":11.8},
+{"week":"2026-07-10","actual":41,"model":39.1,"resid":1.9,"resid4":11.8},
 {"week":"2026-07-17","actual":32,"model":37.4,"resid":-5.4,"resid4":8.8},
 {"week":"2026-07-24","actual":28,"model":33.1,"resid":-5.1,"resid4":8.2},
 {"week":"2026-07-31","actual":33,"model":37.9,"resid":-4.9,"resid4":-3.4},
@@ -267,29 +266,30 @@ const RES=[{"week":"2025-12-26","actual":-37,"model":-44.0,"resid":7.0,"resid4":
 {"week":"2026-08-21","actual":15,"model":16.0,"resid":-1.0,"resid4":-2.6},
 {"week":"2026-08-28","actual":30,"model":42.6,"resid":-12.6,"resid4":-4.5},
 {"week":"2026-09-04","actual":40,"model":32.0,"resid":8.0,"resid4":-1.6},
-{"week":"2026-09-11","actual":44,"model":47.3,"resid":-3.3,"resid4":-2.2},
+{"week":"2026-09-11","actual":44,"model":47.2,"resid":-3.2,"resid4":-2.2},
 {"week":"2026-09-18","actual":53,"model":51.9,"resid":1.1,"resid4":-1.7},
 {"week":"2026-09-25","actual":64,"model":63.4,"resid":0.6,"resid4":1.6},
 {"week":"2026-10-02","actual":85,"model":106.8,"resid":-21.8,"resid4":-5.9},
-{"week":"2026-10-09","actual":67,"model":96.1,"resid":-29.1,"resid4":-12.3},
+{"week":"2026-10-09","actual":67,"model":96.2,"resid":-29.2,"resid4":-12.3},
 {"week":"2026-10-16","actual":77,"model":102.3,"resid":-25.3,"resid4":-18.9},
 {"week":"2026-10-23","actual":80,"model":81.2,"resid":-1.2,"resid4":-19.4},
-{"week":"2026-10-30","actual":77,"model":104.6,"resid":-27.6,"resid4":-20.8},
-{"week":"2026-11-06","actual":61,"model":97.0,"resid":-36.0,"resid4":-22.5},
+{"week":"2026-10-30","actual":77,"model":104.7,"resid":-27.7,"resid4":-20.8},
+{"week":"2026-11-06","actual":61,"model":97.1,"resid":-36.1,"resid4":-22.6},
 {"week":"2026-11-13","actual":20,"model":42.0,"resid":-22.0,"resid4":-21.7},
-{"week":"2026-11-20","actual":-24,"model":-19.0,"resid":-5.0,"resid4":-22.7},
-{"week":"2026-11-27","actual":-24,"model":-11.0,"resid":-13.0,"resid4":-19.0},
+{"week":"2026-11-20","actual":-24,"model":-18.9,"resid":-5.1,"resid4":-22.7},
+{"week":"2026-11-27","actual":-24,"model":-11.0,"resid":-13.0,"resid4":-19.1},
 {"week":"2026-12-04","actual":-23,"model":-28.7,"resid":5.7,"resid4":-8.6},
-{"week":"2026-12-11","actual":-55,"model":-32.3,"resid":-22.7,"resid4":-8.7},
-{"week":"2026-12-18","actual":-101,"model":-87.6,"resid":-13.4,"resid4":-10.8}];
-const ACC=[{"week_ending":"2026-12-18","estimate":-94,"model":-88,"actual":-101,"miss":-7,"src":"backtest"},
+{"week":"2026-12-11","actual":-55,"model":-32.2,"resid":-22.8,"resid4":-8.8},
+{"week":"2026-12-18","actual":-101,"model":-87.5,"resid":-13.5,"resid4":-10.9},
+{"week":"2026-12-25","actual":-79,"model":-82.8,"resid":3.8,"resid4":-6.7}];
+const ACC=[{"week_ending":"2026-12-25","estimate":-91,"model":-83,"actual":-79,"miss":12,"src":"live"},
+{"week_ending":"2026-12-18","estimate":-94,"model":-88,"actual":-101,"miss":-7,"src":"backtest"},
 {"week_ending":"2026-12-11","estimate":-39,"model":-32,"actual":-55,"miss":-16,"src":"backtest"},
 {"week_ending":"2026-12-04","estimate":-43,"model":-29,"actual":-23,"miss":20,"src":"backtest"},
 {"week_ending":"2026-11-27","estimate":-28,"model":-11,"actual":-24,"miss":4,"src":"backtest"},
 {"week_ending":"2026-11-20","estimate":-35,"model":-19,"actual":-24,"miss":11,"src":"backtest"},
 {"week_ending":"2026-11-13","estimate":25,"model":42,"actual":20,"miss":-5,"src":"backtest"},
-{"week_ending":"2026-11-06","estimate":81,"model":97,"actual":61,"miss":-20,"src":"backtest"},
-{"week_ending":"2026-10-30","estimate":90,"model":105,"actual":77,"miss":-13,"src":"backtest"}];
+{"week_ending":"2026-11-06","estimate":82,"model":97,"actual":61,"miss":-20,"src":"backtest"}];
 const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
 const fmt=(v,d=0)=>v===null?"&ndash;":Number(v).toLocaleString(undefined,{minimumFractionDigits:d,maximumFractionDigits:d});
 const sgn=(v,d=0)=>v===null?"&ndash;":(v>0?"+":"")+fmt(v,d);
