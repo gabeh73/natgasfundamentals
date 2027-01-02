@@ -33,11 +33,11 @@ a{color:var(--accent)}
 <div style="margin:0 0 18px;font-size:14px"><b style="margin-right:14px">Weather and storage overview</b><a href="storage.html">Regional storage estimate</a></div>
 <header>
 <h1>US Natural Gas Fundamentals</h1>
-<p>Weather, storage and the weekly supply/demand balance. Updated Jan 01, 2027 21:25 ET.</p>
+<p>Weather, storage and the weekly supply/demand balance. Updated Jan 02, 2027 00:32 ET.</p>
 </header>
 
 <div class="kpis">
- <div class="kpi"><div class="l">Next EIA report, Thu Jan 14</div><div class="v">-63 Bcf</div><div class="n">estimate for week ending Jan 08: weather model -58, plus 0.75 &times; 4-week residual (-5)</div></div>
+ <div class="kpi"><div class="l">Next EIA report, Thu Jan 14</div><div class="v">-55 Bcf</div><div class="n">estimate for week ending Jan 08: weather model -50, plus 0.75 &times; 4-week residual (-5)</div></div>
  <div class="kpi"><div class="l">Last report, week ending Dec 25, 2026</div><div class="v">-79 Bcf</div><div class="n">our estimate -91; weather model -83 (residual +3.8)</div></div>
  <div class="kpi"><div class="l">4-week residual</div><div class="v">-6.7 Bcf/wk</div><div class="n">-0.96 Bcf/d vs weather (negative = tighter)</div></div>
  <div class="kpi"><div class="l">Working gas in storage</div><div class="v">3,576 Bcf</div><div class="n">+262 vs 5-yr avg, +207 vs last year</div></div>
@@ -113,7 +113,7 @@ const DAILY=[{"date":"2026-11-16","type":"actual","gwdd":18.2,"normal":18.9,"las
 {"date":"2026-12-28","type":"actual","gwdd":23.8,"normal":26.7,"last_year":28.5},
 {"date":"2026-12-29","type":"actual","gwdd":24.8,"normal":27.0,"last_year":34.3},
 {"date":"2026-12-30","type":"actual","gwdd":26.0,"normal":27.4,"last_year":30.8},
-{"date":"2027-01-01","type":"forecast","gwdd":23.5,"normal":27.9,"last_year":31.9},
+{"date":"2027-01-01","type":"forecast","gwdd":18.8,"normal":27.9,"last_year":31.9},
 {"date":"2027-01-02","type":"forecast","gwdd":23.7,"normal":28.0,"last_year":31.3},
 {"date":"2027-01-03","type":"forecast","gwdd":24.8,"normal":28.1,"last_year":28.9},
 {"date":"2027-01-04","type":"forecast","gwdd":22.7,"normal":28.1,"last_year":24.9},
@@ -159,7 +159,7 @@ const DAILY=[{"date":"2026-11-16","type":"actual","gwdd":18.2,"normal":18.9,"las
 {"date":"2027-02-13","type":"normal","gwdd":27.8,"normal":27.8,"last_year":21.3},
 {"date":"2027-02-14","type":"normal","gwdd":27.6,"normal":27.5,"last_year":21.1},
 {"date":"2027-02-15","type":"normal","gwdd":27.3,"normal":27.3,"last_year":20.2}];
-const UP=[{"week_ending":"2027-01-08","report_date":"2027-01-14","weather":"forecast","gwhdd":153.0,"gwhdd_vs_normal":-43.2,"gwcdd":0.0,"model_bcf":-58,"est_bcf":-63,"holiday":"New Year's Day"},
+const UP=[{"week_ending":"2027-01-08","report_date":"2027-01-14","weather":"forecast","gwhdd":148.4,"gwhdd_vs_normal":-47.9,"gwcdd":0.0,"model_bcf":-50,"est_bcf":-55,"holiday":"New Year's Day"},
 {"week_ending":"2027-01-15","report_date":"2027-01-21","weather":"forecast","gwhdd":142.7,"gwhdd_vs_normal":-63.7,"gwcdd":0.0,"model_bcf":-55,"est_bcf":-60,"holiday":""},
 {"week_ending":"2027-01-22","report_date":"2027-01-28","weather":"forecast+normal","gwhdd":202.0,"gwhdd_vs_normal":-11.5,"gwcdd":0.5,"model_bcf":-157,"est_bcf":-162,"holiday":"MLK Day"},
 {"week_ending":"2027-01-29","report_date":"2027-02-04","weather":"normal","gwhdd":216.7,"gwhdd_vs_normal":0.0,"gwcdd":0.6,"model_bcf":-182,"est_bcf":-187,"holiday":""},
@@ -167,7 +167,7 @@ const UP=[{"week_ending":"2027-01-08","report_date":"2027-01-14","weather":"fore
 const WX=[{"week_ending":"2026-12-11","type":"actual","gwhdd":120.5,"gwhdd_normal":174.3,"gwhdd_vs":-53.8,"gwcdd":6.4,"gwcdd_normal":1.6},
 {"week_ending":"2026-12-18","type":"actual","gwhdd":160.4,"gwhdd_normal":183.8,"gwhdd_vs":-23.4,"gwcdd":1.0,"gwcdd_normal":1.6},
 {"week_ending":"2026-12-25","type":"actual","gwhdd":157.6,"gwhdd_normal":183.8,"gwhdd_vs":-26.2,"gwcdd":1.0,"gwcdd_normal":1.5},
-{"week_ending":"2027-01-08","type":"forecast","gwhdd":153.0,"gwhdd_normal":196.3,"gwhdd_vs":-43.2,"gwcdd":0.0,"gwcdd_normal":1.2},
+{"week_ending":"2027-01-08","type":"forecast","gwhdd":148.4,"gwhdd_normal":196.3,"gwhdd_vs":-47.9,"gwcdd":0.0,"gwcdd_normal":1.2},
 {"week_ending":"2027-01-15","type":"forecast","gwhdd":142.7,"gwhdd_normal":206.4,"gwhdd_vs":-63.7,"gwcdd":0.0,"gwcdd_normal":0.7},
 {"week_ending":"2027-01-22","type":"forecast+normal","gwhdd":202.0,"gwhdd_normal":213.5,"gwhdd_vs":-11.5,"gwcdd":0.5,"gwcdd_normal":0.7},
 {"week_ending":"2027-01-29","type":"normal","gwhdd":216.7,"gwhdd_normal":216.7,"gwhdd_vs":0.0,"gwcdd":0.6,"gwcdd_normal":0.6}];
