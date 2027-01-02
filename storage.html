@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Weekly EIA storage estimate by region - natgasfundamentals.com</title>
+<meta name="description" content="Estimate of the next EIA weekly storage change for each region, from pipeline storage postings, power burn and weather.">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+<style>
+:root{color-scheme:light;--bg:#f7f7f5;--surface:#ffffff;--text:#191919;--text2:#666666;--grid:#e6e6e6;--border:#e2e2e0;
+--s1:#257de0;--neutral:#9a9a9a;--band:rgba(150,150,150,.18);--tight:#257de0;--loose:#ec4647;--accent:#0f4a96}
+@media (prefers-color-scheme: dark){:root{color-scheme:dark;--bg:#121212;--surface:#191919;--text:#efefef;--text2:#9c9c9c;--grid:#2c2c2c;--border:#2a2a2a;
+--s1:#338ced;--neutral:#8a8a8a;--band:rgba(160,160,160,.16);--tight:#338ced;--loose:#eb6263;--accent:#84b9f3}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+.wrap{max-width:1080px;margin:0 auto;padding:28px 20px 60px}
+header h1{font-size:26px;margin:0 0 4px;letter-spacing:-.01em}header p{margin:0;color:var(--text2)}
+h2{font-size:19px;margin:36px 0 4px}.sub{color:var(--text2);margin:0 0 14px;font-size:14px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:12px;margin-top:22px}
+.kpi{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:14px 16px}
+.kpi .l{color:var(--text2);font-size:13px}.kpi .v{font-size:26px;font-weight:600;font-variant-numeric:tabular-nums;margin-top:2px}
+.kpi .n{color:var(--text2);font-size:13px;font-variant-numeric:tabular-nums}
+.card{background:var(--surface);border:1px solid var(--border);border-radius:10px;padding:16px}
+.chart{position:relative;height:300px}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:820px){.grid2{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums;font-size:14px}
+th,td{padding:7px 8px;text-align:right;border-bottom:1px solid var(--border)}th{color:var(--text2);font-weight:500;font-size:13px}
+td:first-child,th:first-child,td.t,th.t{text-align:left}.tag{font-size:12px;color:var(--text2)}
+.note{color:var(--text2);font-size:13px;margin-top:8px}footer{margin-top:44px;color:var(--text2);font-size:13px;border-top:1px solid var(--border);padding-top:16px}
+a{color:var(--accent)}
+</style>
+<style>
+.nav{margin:0 0 18px;font-size:14px}.nav a{margin-right:14px}
+.status{border-radius:12px;padding:18px 20px;margin:18px 0 6px;display:flex;gap:18px;align-items:center;flex-wrap:wrap;border:1px solid var(--border)}
+.status .big{font-size:34px;font-weight:700;letter-spacing:.04em}
+.status.final{background:rgba(40,160,90,.12)}.status.final .big{color:#1f8a4c}
+.status.prelim{background:rgba(230,160,20,.14)}.status.prelim .big{color:#b57400}
+.status .meta{color:var(--text2);font-size:14px;max-width:720px}
+.scroll{overflow-x:auto}tr.est td{font-size:16px;background:rgba(37,125,224,.06)}
+</style></head>
+<body><div class="wrap">
+<div class="nav"><a href="index.html">Weather and storage overview</a><b>Regional storage estimate</b></div>
+<header><h1>EIA storage estimate by region</h1>
+<p>Week ending Jan 01, 2027 (Friday to Thursday), reported by EIA on Thu Jan 07.</p></header>
+<div class="status prelim"><div class="big">PRELIMINARY</div>
+<div class="meta"><b>As of Fri Jan 01, 2027 20:09 ET.</b> Pipeline data in for 0 of 7 gas days (fewest across regions), power burn for 7 of 7, weather partly forecast. The missing days come from each field&rsquo;s weather model and the forecast weather; the estimate firms up as the rest posts, usually by Saturday or Sunday.</div></div>
+
+<h2>Week ending Jan 01</h2>
+<p class="sub">Each region&rsquo;s estimate combines its weather model, the storage injections and withdrawals that pipelines and storage operators post (&ldquo;scrapes&rdquo;), gas-fired power burn beyond what the weather explains, and last week&rsquo;s miss. South Central salt and non-salt are separate models, so they need not add up to South Central.</p>
+<div class="card scroll"><table><tr><th class=t></th><th>Lower 48</th><th>East</th><th>Midwest</th><th>Mountain</th><th>Pacific</th><th>South Central</th><th>SC salt</th><th>SC non-salt</th></tr><tr class=est><td class=t><b>Storage change estimate, Bcf</b></td><td><b>&ndash;</b></td><td><b>&ndash;</b></td><td><b>&ndash;</b></td><td><b>&ndash;</b></td><td><b>-4</b></td><td><b>&ndash;</b></td><td><b>&ndash;</b></td><td><b>&ndash;</b></td></tr><tr><td class=t>Gas-weighted HDD</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td class=t>Gas-weighted CDD</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td class=t>Pipeline storage scrapes, Bcf</td><td>-6.4</td><td>&ndash;</td><td>&ndash;</td><td>-3.1</td><td>-3.3</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td class=t>Power burn (EIA-930), Bcf</td><td>227.1</td><td>95.1</td><td>42.3</td><td>15.2</td><td>16.9</td><td>57.6</td><td>57.6</td><td>57.6</td></tr><tr><td class=t>Gas days of pipeline data</td><td>7 of 7</td><td>&ndash;</td><td>&ndash;</td><td>7 of 7</td><td>7 of 7</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr></table>
+<div class="note">Scrapes: the net of the posted injections and withdrawals in our archive (a part of each region&rsquo;s storage; no-notice deliveries are counted for Columbia and Eastern Gas). Power burn: gas burned by power plants, from EIA&rsquo;s hourly grid data (EIA-930), at an assumed 7.5 MMBtu/MWh. Weather: .</div></div>
+
+<h2>Following week, ending Jan 08</h2>
+<p class="sub">An early look: mostly weather forecast until its gas days start posting.</p>
+<div class="card scroll"><table><tr><th class=t></th><th>Lower 48</th><th>East</th><th>Midwest</th><th>Mountain</th><th>Pacific</th><th>South Central</th><th>SC salt</th><th>SC non-salt</th></tr><tr class=est><td class=t><b>Storage change estimate, Bcf</b></td><td><b>-59</b></td><td><b>-34</b></td><td><b>-30</b></td><td><b>-5</b><sup>w</sup></td><td><b>-6</b><sup>w</sup></td><td><b>+17</b></td><td><b>+14</b></td><td><b>-4</b></td></tr><tr><td class=t>Gas-weighted HDD</td><td>152.4</td><td>185.5</td><td>176.8</td><td>142.2</td><td>78.4</td><td>43.3</td><td>43.3</td><td>43.3</td></tr><tr><td class=t>Gas-weighted CDD</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td class=t>Pipeline storage scrapes, Bcf</td><td>-3.4</td><td>-3.1</td><td>-6.7</td><td>&ndash;</td><td>&ndash;</td><td>+6.3</td><td>+7.9</td><td>-1.5</td></tr><tr><td class=t>Power burn (EIA-930), Bcf</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td></tr><tr><td class=t>Gas days of pipeline data</td><td>1 of 7</td><td>1 of 7</td><td>1 of 7</td><td>&ndash;</td><td>&ndash;</td><td>1 of 7</td><td>1 of 7</td><td>1 of 7</td></tr></table>
+<div class="note"><sup>w</sup> Weather only (no pipeline data for this week yet): that region&rsquo;s EIA change modelled on its degree days, month and holidays over the last five years.</div></div>
+
+<h2>Last report: week ending Dec 25</h2>
+<div class="card scroll"><table><tr><th class=t></th><th>Lower 48</th><th>East</th><th>Midwest</th><th>Mountain</th><th>Pacific</th><th>South Central</th><th>SC salt</th><th>SC non-salt</th></tr><tr class=est><td class=t><b>Storage change estimate, Bcf</b></td><td><b>-75</b></td><td><b>-22</b></td><td><b>-26</b></td><td><b>-9</b></td><td><b>-10</b></td><td><b>-8</b></td><td><b>+1</b></td><td><b>-13</b></td></tr><tr><td class=t>EIA reported</td><td>-79</td><td>-19</td><td>-32</td><td>-8</td><td>-10</td><td>-10</td><td>+6</td><td>-16</td></tr><tr><td class=t>Miss (EIA &minus; estimate)</td><td>-4</td><td>+3</td><td>-6</td><td>+1</td><td>0</td><td>-2</td><td>+5</td><td>-3</td></tr><tr><td class=t>Gas-weighted HDD</td><td>157.6</td><td>145.7</td><td>206.0</td><td>190.7</td><td>89.2</td><td>115.6</td><td>115.6</td><td>115.6</td></tr><tr><td class=t>Gas-weighted CDD</td><td>1.0</td><td>2.3</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td><td>0.0</td></tr><tr><td class=t>Pipeline storage scrapes, Bcf</td><td>-73.6</td><td>-25.8</td><td>-29.2</td><td>-3.4</td><td>-8.9</td><td>-6.4</td><td>+1.7</td><td>-8.1</td></tr><tr><td class=t>Power burn (EIA-930), Bcf</td><td>219.1</td><td>93.9</td><td>38.2</td><td>14.2</td><td>17.0</td><td>55.7</td><td>55.7</td><td>55.7</td></tr></table>
+<div class="note">Estimates here are recomputed by the model with the data as it now stands; from now on each run is logged, so the record will show the number published before each report.</div></div>
+
+<h2>Lower 48: estimate vs EIA</h2>
+<p class="sub">Sum of the five regional estimates. Average miss over the last 52 reports: 8.0 Bcf (a national weather model with last week&rsquo;s miss carried forward: 12.2 Bcf). Backtest: each week estimated only from data available before it.</p>
+<div class="card"><div class="chart"><canvas id="cAcc" role="img" aria-label="Lower 48 weekly storage change, EIA vs regional estimate"></canvas></div></div>
+
+<footer><p><b>Sources.</b> Pipeline and storage operators&rsquo; FERC informational postings (operationally available capacity, no-notice reports); EIA Weekly Natural Gas Storage Report; EIA-930 hourly grid data; NOAA temperatures and GFS/ECMWF forecasts via Open-Meteo.</p>
+<p>For information only, not investment advice.</p></footer>
+</div>
+<script>
+const ACC=[{"week":"2026-07-03","est":56.5,"eia":61},
+{"week":"2026-07-10","est":35.3,"eia":41},
+{"week":"2026-07-17","est":35.5,"eia":32},
+{"week":"2026-07-24","est":37.7,"eia":28},
+{"week":"2026-07-31","est":38.3,"eia":33},
+{"week":"2026-08-07","est":39.2,"eia":36},
+{"week":"2026-08-14","est":26.8,"eia":16},
+{"week":"2026-08-21","est":17.6,"eia":15},
+{"week":"2026-08-28","est":31.5,"eia":30},
+{"week":"2026-09-04","est":46.9,"eia":40},
+{"week":"2026-09-11","est":46.2,"eia":44},
+{"week":"2026-09-18","est":65.1,"eia":53},
+{"week":"2026-09-25","est":66.1,"eia":64},
+{"week":"2026-10-02","est":91.6,"eia":85},
+{"week":"2026-10-09","est":74.8,"eia":67},
+{"week":"2026-10-16","est":83.9,"eia":77},
+{"week":"2026-10-23","est":70.6,"eia":80},
+{"week":"2026-10-30","est":84.7,"eia":77},
+{"week":"2026-11-06","est":51.2,"eia":61},
+{"week":"2026-11-13","est":20.4,"eia":20},
+{"week":"2026-11-20","est":-34.7,"eia":-24},
+{"week":"2026-11-27","est":-23.2,"eia":-24},
+{"week":"2026-12-04","est":-43.0,"eia":-23},
+{"week":"2026-12-11","est":-52.8,"eia":-55},
+{"week":"2026-12-18","est":-103.9,"eia":-101},
+{"week":"2026-12-25","est":-75.8,"eia":-79}];
+const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const md=s=>{const d=new Date(s+"T12:00:00");return d.toLocaleDateString(undefined,{month:"short",day:"numeric"})};
+new Chart(cAcc,{data:{labels:ACC.map(r=>md(r.week)),datasets:[
+ {type:"bar",label:"EIA reported",data:ACC.map(r=>r.eia),backgroundColor:css("--neutral"),borderRadius:3,categoryPercentage:.85,barPercentage:.8,order:2},
+ {type:"line",label:"Estimate (sum of regions)",data:ACC.map(r=>r.est),borderColor:css("--s1"),borderWidth:2,pointRadius:2.5,pointBackgroundColor:css("--s1"),order:1}]},
+ options:{responsive:true,maintainAspectRatio:false,animation:false,interaction:{mode:"index",intersect:false},
+  plugins:{legend:{labels:{color:css("--text2"),boxWidth:14,boxHeight:8}},tooltip:{callbacks:{label:c=>`${c.dataset.label}: ${c.raw>0?"+":""}${c.raw} Bcf`}}},
+  scales:{x:{grid:{display:false},ticks:{color:css("--text2"),maxRotation:0,autoSkipPadding:10}},y:{grid:{color:css("--grid")},ticks:{color:css("--text2")},title:{display:true,text:"Bcf",color:css("--text2")}}}}});
+</script></body></html>
